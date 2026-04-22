@@ -1,0 +1,76 @@
+/* ── Global Reset & CSS Variables ─────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --font-primary: 'Inter', sans-serif;
+  --font-display: 'Outfit', sans-serif;
+
+  /* Brand Colors */
+  --primary:       #fc8019;
+  --primary-light: #ff9947;
+  --primary-dark:  #e4700d;
+  --secondary:     #60b246;
+  --accent:        #282c3f;
+
+  /* Status Colors */
+  --success: #60b246;
+  --warning: #ffa62b;
+  --danger:  #db2828;
+  --info:    #4cc9f0;
+
+  /* Neutrals */
+  --bg:         #f9f9f9;
+  --bg-card:    #ffffff;
+  --bg-surface: #f0f0f5;
+  --border:     rgba(40, 44, 63, 0.1);
+  --text:       #282c3f;
+  --text-muted: #686b78;
+  --text-light: #ffffff;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(40,44,63,0.05);
+  --shadow-md: 0 4px 24px rgba(40,44,63,0.1);
+  --shadow-lg: 0 8px 48px rgba(252,128,25,0.15);
+  --shadow-glow: 0 0 24px rgba(252,128,25,0.3);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+
+  /* Transitions */
+  --transition: 0.25s ease;
+  --transition-slow: 0.4s ease;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--primary-light); text-decoration: none; transition: color var(--transition); }
+a:hover { color: var(--primary); }
+
+img { max-width: 100%; display: block; }
+
+ul { list-style: none; }
+
+button { cursor: pointer; border: none; outline: none; font-family: var(--font-primary); }
+
+input, select, textarea {
+  font-family: var(--font-primary);
+  font-size: 0.95rem;
+  outline: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }
