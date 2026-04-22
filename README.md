@@ -2,7 +2,6 @@
 
 A production-grade Event Management ERP Module built with the **MERN** stack (MongoDB, Express.js, React, Node.js). This platform provides a comprehensive solution for managing event vendors, tracking orders, and handling user requests with secure role-based access control.
 
-The frontend features a clean, responsive UI with a vibrant **Swiggy-inspired color theme**.
 
 ---
 
